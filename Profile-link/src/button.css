@@ -1,0 +1,25 @@
+.btn.git:hover{
+   cursor: pointer;
+    background-color: yellow;
+    color:black
+}
+.btn.face:hover{
+    cursor: pointer;
+    background-color: blue;
+    color:black
+}
+.btn.linked:hover{
+    cursor: pointer;
+    background-color: rgb(93, 93, 233);
+    color:black
+}
+.btn.insta:hover{
+    cursor: pointer;
+    background-color: rgb(235, 52, 28);
+    color:black
+}
+.btn.twitter:hover{
+    cursor: pointer;
+    background-color: rgb(60, 60, 105);
+    color:black
+}
